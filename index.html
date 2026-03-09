@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="font-size: 24px; color: blue;">Hello, World!</h1>
+
+    <h3>This is a heading level 3.</h3>
+
+    <button id = 'navigateButton'>Go to another page</button>
+
+    <script>
+        const navigateButton = document.getElementById('navigateButton');
+        navigateButton.addEventListener('click', () => {
+            window.location.href = 'https://www.google.com';
+        });
+    </script>
+
+    <p id = 'main'>This is a paragraph.</p>
+
+    <p>Today is a <b>very</b> good day to learn HTML.</p>
+
+    <p class = 'link'>
+        <a href="https://www.northeastern.edu">Check my university website</a>
+    </p>
+
+    <p>
+        <a href="test.html">Test page</a>
+    </p>
+
+    <u>
+        <li>Talk to my professor</li>
+        <li>Talk to my classmates</li>
+        <li>Google it</li>
+    </u>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhC0lTRcyjOLTSbrV5k5clt7SG1z6qETpzXA&s" 
+    alt="picture of a cat" width="3000" height="300">
+</body>
+</html>
